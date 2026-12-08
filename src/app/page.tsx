@@ -76,17 +76,11 @@ export default function HomePage() {
               <line x1="-440" y1="-440" x2="440" y2="440" stroke="#00b4d8" strokeWidth="1.2" strokeOpacity="0.25" />
               <line x1="440" y1="-440" x2="-440" y2="440" stroke="#00b4d8" strokeWidth="1.2" strokeOpacity="0.25" />
 
-              {/* Keystone Markings */}
-              <text x="0" y="-295" textAnchor="middle" fill="#006097" fontSize="13" fontWeight="800" letterSpacing="3">✦ CHRIST OUR ROCK ✦</text>
-              <text x="310" y="5" textAnchor="start" fill="#006097" fontSize="13" fontWeight="800" letterSpacing="3">✦ FAITH ALONE ✦</text>
-              <text x="0" y="315" textAnchor="middle" fill="#006097" fontSize="13" fontWeight="800" letterSpacing="3">✦ MATTHEW 7:24 ✦</text>
-              <text x="-310" y="5" textAnchor="end" fill="#006097" fontSize="13" fontWeight="800" letterSpacing="3">✦ GRACE ALONE ✦</text>
-
               {/* Decorative Keystone Points */}
-              <circle cx="210" cy="-210" r="4" fill="#0095da" />
-              <circle cx="-210" cy="-210" r="4" fill="#0095da" />
-              <circle cx="210" cy="210" r="4" fill="#0095da" />
-              <circle cx="-210" cy="210" r="4" fill="#0095da" />
+              <circle cx="210" cy="-210" r="4" fill="#0095da" opacity="0.5" />
+              <circle cx="-210" cy="-210" r="4" fill="#0095da" opacity="0.5" />
+              <circle cx="210" cy="210" r="4" fill="#0095da" opacity="0.5" />
+              <circle cx="-210" cy="210" r="4" fill="#0095da" opacity="0.5" />
             </g>
           </svg>
         </div>
@@ -94,9 +88,9 @@ export default function HomePage() {
         <div className="relative max-w-5xl mx-auto text-center z-10 flex flex-col items-center">
           
           {/* PROMINENT HERO EMBLEM & LOGO */}
-          <div className="mb-6 flex flex-col items-center">
+          <div className="mb-8 flex flex-col items-center">
             {/* Glowing Logo Icon Medallion */}
-            <div className="relative w-28 h-28 sm:w-36 sm:h-36 mb-4 rounded-3xl bg-compass-navy-deep border-2 border-compass-cyan/80 p-3 shadow-[0_12px_40px_rgba(0,149,218,0.25)] flex items-center justify-center backdrop-blur-xl hover:scale-105 transition-all">
+            <div className="relative w-28 h-28 sm:w-36 sm:h-36 mb-6 rounded-3xl bg-compass-navy-deep border-2 border-compass-cyan/80 p-3 shadow-[0_12px_40px_rgba(0,149,218,0.25)] flex items-center justify-center backdrop-blur-xl hover:scale-105 transition-all">
               <div className="absolute inset-0 bg-gradient-to-tr from-sky-400/25 to-teal-300/30 rounded-3xl -z-10 blur-xl" />
               <svg className="w-full h-full text-compass-cyan drop-shadow-[0_0_15px_rgba(0,227,204,0.5)]" viewBox="0 0 512 512" fill="none">
                 {/* 1. Foundation Rings */}

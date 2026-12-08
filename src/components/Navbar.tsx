@@ -83,11 +83,11 @@ export default function Navbar() {
                 </svg>
               </div>
               <div className="flex flex-col">
-                <div className="flex items-baseline space-x-1.5">
+                <div className="flex items-baseline space-x-1.5 leading-none">
                   <span className="text-2xl font-black tracking-wider text-white">THE ROCK</span>
                   <span className="text-[10px] font-bold text-compass-cyan tracking-widest uppercase">WELS</span>
                 </div>
-                <span className="text-[10px] font-semibold text-slate-400 tracking-wider uppercase -mt-0.5">
+                <span className="text-[10px] font-semibold text-slate-400 tracking-wider uppercase mt-1">
                   Built On The Unshakable
                 </span>
               </div>

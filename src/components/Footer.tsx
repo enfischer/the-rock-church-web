@@ -84,7 +84,7 @@ export default function Footer() {
                 <Clock className="w-4 h-4 text-compass-cyan mt-0.5 flex-shrink-0" />
                 <div>
                   <strong className="text-slate-200 block">Sundays @ 10:00 AM</strong>
-                  <span>Pre-service Coffee & Fellowship at 9:30 AM</span>
+                  <span>Coffee & Fellowship Before and After Services</span>
                 </div>
               </li>
               <li className="flex items-start gap-2.5">

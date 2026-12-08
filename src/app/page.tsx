@@ -378,7 +378,7 @@ export default function HomePage() {
               <div className="border-t border-white/10 pt-4 flex justify-between items-center text-xs">
                 <div>
                   <span className="text-slate-400 block">Service Time</span>
-                  <span className="text-compass-cyan font-bold text-sm">Sunday @ 10:00 AM</span>
+                  <span className="text-compass-cyan font-bold text-sm">Saturdays @ 4:00 PM</span>
                 </div>
                 <a
                   href={`https://maps.google.com/?q=${encodeURIComponent('1825 N Clairemont Ave, Eau Claire, WI 54703')}`}

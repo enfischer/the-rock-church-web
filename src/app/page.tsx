@@ -24,74 +24,16 @@ export default function HomePage() {
 
   return (
     <div>
-      {/* 1. HERO SECTION (LUMINOUS, AIRY DAYLIGHT WITH ARCHITECTURAL FOUNDATION BLUEPRINT) */}
-      <section className="relative min-h-[90vh] flex items-center justify-center bg-gradient-to-b from-[#f0f7fc] via-[#e4f2fd] to-[#f8fafc] text-slate-900 overflow-hidden py-20 px-4 sm:px-6 lg:px-8 border-b border-sky-200/70">
-        
-        {/* Layer 1: Ambient Luminous Color Radiance Blobs */}
-        <div className="absolute -top-36 -left-36 w-[650px] h-[650px] bg-gradient-to-br from-sky-400/20 via-teal-300/15 to-transparent rounded-full blur-[130px] pointer-events-none" />
-        <div className="absolute -top-20 -right-20 w-[600px] h-[600px] bg-gradient-to-bl from-cyan-300/25 via-sky-200/20 to-transparent rounded-full blur-[110px] pointer-events-none" />
-        <div className="absolute -bottom-36 left-1/2 -translate-x-1/2 w-[850px] h-[500px] bg-sky-300/15 rounded-full blur-[140px] pointer-events-none" />
-
-        {/* Layer 2: PROMINENT & NOTICEABLE ARCHITECTURAL BEDROCK FOUNDATION LATTICE */}
-        <div className="absolute inset-0 pointer-events-none flex items-center justify-center opacity-85">
-          <svg className="w-full h-full max-w-7xl" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              {/* Luminous Blueprint Dot Grid Pattern */}
-              <pattern id="rockGridLight" width="48" height="48" patternUnits="userSpaceOnUse">
-                <circle cx="24" cy="24" r="1.5" fill="#0095da" opacity="0.3" />
-                <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#0095da" strokeWidth="0.6" opacity="0.12" />
-              </pattern>
-              
-              <linearGradient id="rockBeamGradLight" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#0095da" stopOpacity="0.65" />
-                <stop offset="50%" stopColor="#00b4d8" stopOpacity="0.35" />
-                <stop offset="100%" stopColor="#00a896" stopOpacity="0.65" />
-              </linearGradient>
-
-              <radialGradient id="rockCenterGlowLight" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stopColor="#0095da" stopOpacity="0.12" />
-                <stop offset="70%" stopColor="#00e3cc" stopOpacity="0.04" />
-                <stop offset="100%" stopColor="#ffffff" stopOpacity="0" />
-              </radialGradient>
-            </defs>
-
-            {/* Dot Grid Background */}
-            <rect width="100%" height="100%" fill="url(#rockGridLight)" />
-
-            {/* Central Radial Radiance */}
-            <circle cx="600" cy="400" r="380" fill="url(#rockCenterGlowLight)" />
-
-            {/* Architectural Foundation Geometric Rings & Bedrock Lines */}
-            <g transform="translate(600, 400)">
-              <circle cx="0" cy="0" r="160" stroke="url(#rockBeamGradLight)" strokeWidth="2" strokeDasharray="6 8" />
-              <circle cx="0" cy="0" r="280" stroke="#0095da" strokeWidth="1.5" strokeOpacity="0.4" />
-              <circle cx="0" cy="0" r="420" stroke="url(#rockBeamGradLight)" strokeWidth="2" strokeDasharray="12 12" />
-              <circle cx="0" cy="0" r="560" stroke="#0077b6" strokeWidth="1" strokeOpacity="0.25" />
-
-              {/* Foundation Crossbeams & Keystone Alignment Lines */}
-              <line x1="0" y1="-580" x2="0" y2="580" stroke="#0095da" strokeWidth="1.5" strokeOpacity="0.3" strokeDasharray="8 6" />
-              <line x1="-580" y1="0" x2="580" y2="0" stroke="#0095da" strokeWidth="1.5" strokeOpacity="0.3" strokeDasharray="8 6" />
-              
-              {/* 45-degree Foundation Rays */}
-              <line x1="-440" y1="-440" x2="440" y2="440" stroke="#00b4d8" strokeWidth="1.2" strokeOpacity="0.25" />
-              <line x1="440" y1="-440" x2="-440" y2="440" stroke="#00b4d8" strokeWidth="1.2" strokeOpacity="0.25" />
-
-              {/* Decorative Keystone Points */}
-              <circle cx="210" cy="-210" r="4" fill="#0095da" opacity="0.5" />
-              <circle cx="-210" cy="-210" r="4" fill="#0095da" opacity="0.5" />
-              <circle cx="210" cy="210" r="4" fill="#0095da" opacity="0.5" />
-              <circle cx="-210" cy="210" r="4" fill="#0095da" opacity="0.5" />
-            </g>
-          </svg>
-        </div>
+      {/* 1. HERO SECTION (THE ROCK WATERCOLOR LANDSCAPE & ARCHED CROSS) */}
+      <section className="relative min-h-[90vh] flex items-center justify-center bg-rock-hero text-slate-900 overflow-hidden py-20 px-4 sm:px-6 lg:px-8 border-b border-amber-200/70">
 
         <div className="relative max-w-5xl mx-auto text-center z-10 flex flex-col items-center">
           
           {/* PROMINENT HERO EMBLEM & LOGO */}
           <div className="mb-8 flex flex-col items-center">
             {/* Hero Logo Medallion */}
-            <div className="relative w-32 h-32 sm:w-40 sm:h-40 mb-6 rounded-3xl bg-white border-2 border-sky-200/90 p-3 shadow-[0_14px_40px_rgba(0,29,52,0.14)] flex items-center justify-center hover:scale-105 transition-all">
-              <div className="absolute inset-0 bg-gradient-to-tr from-sky-400/20 to-amber-300/20 rounded-3xl -z-10 blur-xl" />
+            <div className="relative w-32 h-32 sm:w-40 sm:h-40 mb-6 rounded-3xl bg-white/95 border-2 border-amber-200/90 p-3 shadow-[0_14px_40px_rgba(0,29,52,0.12)] flex items-center justify-center hover:scale-105 transition-all">
+              <div className="absolute inset-0 bg-gradient-to-tr from-amber-300/25 to-sky-300/20 rounded-3xl -z-10 blur-xl" />
               <img
                 src="/branding/the_rock_logo.png"
                 alt="The Rock Lutheran Church Logo"
@@ -109,30 +51,30 @@ export default function HomePage() {
                   href="https://wels.net"
                   target="_blank"
                   rel="noreferrer"
-                  className="bg-white hover:bg-slate-50 px-2.5 py-1 rounded-md transition-all shadow-sm border border-slate-200 flex items-center gap-1.5"
+                  className="bg-white hover:bg-slate-50 px-2.5 py-1 rounded-md transition-all shadow-sm border border-amber-200/80 flex items-center gap-1.5"
                   title="Wisconsin Evangelical Lutheran Synod"
                 >
                   <img src="/branding/wels_logo.png" alt="WELS" className="h-4 w-auto object-contain" />
                 </a>
               </div>
-              <span className="text-xs sm:text-sm font-black text-compass-teal tracking-[0.25em] uppercase mt-1">
+              <span className="text-xs sm:text-sm font-black text-amber-700 tracking-[0.25em] uppercase mt-1.5">
                 Built On The Unshakable
               </span>
             </div>
           </div>
 
           {/* Mission Tag */}
-          <div className="inline-flex items-center gap-2 bg-white/85 border border-sky-300 px-4 py-1.5 rounded-full text-xs md:text-sm font-extrabold text-[#006097] tracking-wider uppercase mb-5 shadow-sm backdrop-blur-md">
-            <Sparkles className="w-4 h-4 text-[#0095da]" /> WELS Mission Congregation • Eau Claire, WI
+          <div className="inline-flex items-center gap-2 bg-white/85 border border-amber-300/80 px-4 py-1.5 rounded-full text-xs md:text-sm font-extrabold text-compass-navy tracking-wider uppercase mb-5 shadow-sm backdrop-blur-md">
+            <Sparkles className="w-4 h-4 text-amber-600" /> WELS Mission Congregation • Eau Claire, WI
           </div>
 
           {/* Headline */}
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-black tracking-tight leading-[1.15] mb-5 text-compass-navy">
-            Built on Christ. <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0077b6] via-[#0095da] to-[#00a896]">Grounded in Grace.</span> Ready for Life.
+            Built on Christ. <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#b45309] via-[#d97706] to-[#0077b6]">Grounded in Grace.</span> Ready for Life.
           </h1>
 
           {/* Subtitle */}
-          <p className="text-base sm:text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-9 leading-relaxed font-normal">
+          <p className="text-base sm:text-lg md:text-xl text-slate-700 max-w-3xl mx-auto mb-9 leading-relaxed font-normal bg-white/40 backdrop-blur-[2px] rounded-2xl px-4 py-2">
             When life feels unpredictable and culture keeps shifting, Jesus is our unshakable Rock. We are a welcoming, Christ-centered family discovering the freedom of grace and building our lives together on God&apos;s Word.
           </p>
 
@@ -140,24 +82,24 @@ export default function HomePage() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
             <Link
               href="/plan-a-visit"
-              className="w-full sm:w-auto bg-gradient-to-r from-compass-teal to-compass-cyan text-compass-navy font-black px-8 py-4 rounded-xl text-base sm:text-lg shadow-xl shadow-compass-cyan/25 hover:shadow-2xl hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-2"
+              className="w-full sm:w-auto bg-compass-navy hover:bg-compass-navy-deep text-white font-black px-8 py-4 rounded-xl text-base sm:text-lg shadow-xl shadow-compass-navy/20 hover:shadow-2xl hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-2"
             >
-              <ArrowRight className="w-5 h-5" />
+              <ArrowRight className="w-5 h-5 text-amber-400" />
               Plan Your Visit
             </Link>
             <Link
               href="/messages"
-              className="w-full sm:w-auto bg-white hover:bg-slate-50 text-compass-navy font-bold px-8 py-4 rounded-xl text-base sm:text-lg border border-slate-300 shadow-md hover:shadow-lg backdrop-blur-md transition-all flex items-center justify-center gap-2 hover:border-sky-400"
+              className="w-full sm:w-auto bg-white/90 hover:bg-white text-compass-navy font-bold px-8 py-4 rounded-xl text-base sm:text-lg border border-amber-300/80 shadow-md hover:shadow-lg backdrop-blur-md transition-all flex items-center justify-center gap-2 hover:border-amber-500"
             >
-              <Play className="w-5 h-5 fill-current text-compass-teal" />
+              <Play className="w-5 h-5 fill-current text-amber-600" />
               Listen to Messages
             </Link>
           </div>
 
-          {/* Quick Highlights / Stats (FROSTED GLASS CARDS WITH ENHANCED DEPTH) */}
-          <div className="mt-14 pt-8 border-t border-slate-300/70 grid grid-cols-1 sm:grid-cols-3 gap-5 text-left max-w-4xl mx-auto w-full">
-            <div className="flex items-start gap-3.5 bg-white/75 hover:bg-white/95 p-5 rounded-2xl border border-white hover:border-sky-300 shadow-[0_8px_30px_rgba(0,149,218,0.08)] hover:shadow-[0_12px_35px_rgba(0,149,218,0.18)] backdrop-blur-xl transition-all duration-300 group">
-              <div className="w-11 h-11 rounded-xl bg-sky-100 text-compass-teal flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:bg-compass-teal group-hover:text-white transition-all shadow-sm">
+          {/* Quick Highlights / Stats (FROSTED GLASS CARDS OVER WATERCOLOR LANDSCAPE) */}
+          <div className="mt-14 pt-8 border-t border-amber-900/15 grid grid-cols-1 sm:grid-cols-3 gap-5 text-left max-w-4xl mx-auto w-full">
+            <div className="flex items-start gap-3.5 bg-white/85 hover:bg-white/95 p-5 rounded-2xl border border-amber-200/80 hover:border-amber-400 shadow-[0_8px_30px_rgba(0,29,52,0.08)] hover:shadow-[0_12px_35px_rgba(0,29,52,0.14)] backdrop-blur-md transition-all duration-300 group">
+              <div className="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:bg-compass-navy group-hover:text-amber-400 transition-all shadow-sm">
                 <Clock className="w-5 h-5" />
               </div>
               <div>
@@ -166,8 +108,8 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="flex items-start gap-3.5 bg-white/75 hover:bg-white/95 p-5 rounded-2xl border border-white hover:border-sky-300 shadow-[0_8px_30px_rgba(0,149,218,0.08)] hover:shadow-[0_12px_35px_rgba(0,149,218,0.18)] backdrop-blur-xl transition-all duration-300 group">
-              <div className="w-11 h-11 rounded-xl bg-sky-100 text-compass-teal flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:bg-compass-teal group-hover:text-white transition-all shadow-sm">
+            <div className="flex items-start gap-3.5 bg-white/85 hover:bg-white/95 p-5 rounded-2xl border border-amber-200/80 hover:border-amber-400 shadow-[0_8px_30px_rgba(0,29,52,0.08)] hover:shadow-[0_12px_35px_rgba(0,29,52,0.14)] backdrop-blur-md transition-all duration-300 group">
+              <div className="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:bg-compass-navy group-hover:text-amber-400 transition-all shadow-sm">
                 <MapPin className="w-5 h-5" />
               </div>
               <div>
@@ -176,8 +118,8 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="flex items-start gap-3.5 bg-white/75 hover:bg-white/95 p-5 rounded-2xl border border-white hover:border-sky-300 shadow-[0_8px_30px_rgba(0,149,218,0.08)] hover:shadow-[0_12px_35px_rgba(0,149,218,0.18)] backdrop-blur-xl transition-all duration-300 group">
-              <div className="w-11 h-11 rounded-xl bg-sky-100 text-compass-teal flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:bg-compass-teal group-hover:text-white transition-all shadow-sm">
+            <div className="flex items-start gap-3.5 bg-white/85 hover:bg-white/95 p-5 rounded-2xl border border-amber-200/80 hover:border-amber-400 shadow-[0_8px_30px_rgba(0,29,52,0.08)] hover:shadow-[0_12px_35px_rgba(0,29,52,0.14)] backdrop-blur-md transition-all duration-300 group">
+              <div className="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center flex-shrink-0 group-hover:scale-110 group-hover:bg-compass-navy group-hover:text-amber-400 transition-all shadow-sm">
                 <Smile className="w-5 h-5" />
               </div>
               <div>

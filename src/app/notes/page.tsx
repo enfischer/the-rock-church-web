@@ -47,7 +47,7 @@ export default function SermonNotesPage() {
   };
 
   return (
-    <div className="bg-slate-50 min-h-screen py-8 pb-24 md:py-16 md:pb-16">
+    <div className="bg-rock-page min-h-screen py-8 pb-24 md:py-16 md:pb-16">
       <div className="max-w-3xl mx-auto px-4 sm:px-6">
         
         {/* Header */}

@@ -13,7 +13,7 @@ export default function GivePage() {
   const presetAmounts = ['25', '50', '100', '250', '500'];
 
   return (
-    <div className="bg-slate-50 py-12 sm:py-16 min-h-screen">
+    <div className="bg-rock-page py-12 sm:py-16 min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}

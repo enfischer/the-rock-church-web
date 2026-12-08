@@ -197,8 +197,8 @@ export default function HomePage() {
                 <Clock className="w-5 h-5" />
               </div>
               <div>
-                <h4 className="text-sm sm:text-base font-bold text-compass-navy">Sundays @ 10:00 AM</h4>
-                <p className="text-xs text-slate-600 mt-0.5">Coffee &amp; pastries @ 9:30 AM</p>
+                <h4 className="text-sm sm:text-base font-bold text-compass-navy">Saturdays @ 4:00 PM</h4>
+                <p className="text-xs text-slate-600 mt-0.5">Coffee &amp; snacks @ After Services</p>
               </div>
             </div>
 

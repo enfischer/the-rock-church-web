@@ -178,7 +178,7 @@ export const initialEvents: EventItem[] = [
   {
     id: "event-1",
     title: "The Rock Mission Service",
-    date: "Saturday, January 19, 2027",
+    date: "Saturday, January 16, 2027",
     time: "4:00 PM - 5:30 PM",
     location: "1825 N Clairemont Ave (Cornerstone Auditorium)",
     category: "Worship",

@@ -5,7 +5,7 @@ import Footer from '@/components/Footer';
 import MobileBottomNav from '@/components/MobileBottomNav';
 
 export const viewport: Viewport = {
-  themeColor: '#001D34',
+  themeColor: '#3E3228',
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,

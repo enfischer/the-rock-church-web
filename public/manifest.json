@@ -4,8 +4,8 @@
   "description": "Built on the Unshakable — WELS Mission Church in Eau Claire, WI",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#001D34",
-  "theme_color": "#001D34",
+  "background_color": "#3E3228",
+  "theme_color": "#3E3228",
   "orientation": "portrait",
   "icons": [
     {

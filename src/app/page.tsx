@@ -70,7 +70,7 @@ export default function HomePage() {
 
           {/* Headline */}
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-black tracking-tight leading-[1.15] mb-5 text-compass-navy">
-            Built on Christ. <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#b45309] via-[#d97706] to-[#0077b6]">Grounded in Grace.</span> Ready for Life.
+            Built on Christ. <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#92400e] via-[#c47a1e] to-[#d97706]">Grounded in Grace.</span> Ready for Life.
           </h1>
 
           {/* Subtitle */}

@@ -89,10 +89,10 @@ export const churchData: ChurchInfo = {
   },
   services: [
     {
-      day: "Every Sunday",
-      time: "10:00 AM",
-      coffeeTime: "9:30 AM",
-      description: "Casual, welcoming Christ-centered worship with inspiring music, children's message, and practical Gospel teaching."
+      day: "Selected Saturdays",
+      time: "4:00 PM",
+      coffeeTime: "3:30 PM",
+      description: "Casual, welcoming Christ-centered worship with inspiring music, children welcome, and practical Gospel teaching."
     }
   ]
 };
@@ -177,34 +177,14 @@ export const initialDevotionals: Devotional[] = [
 export const initialEvents: EventItem[] = [
   {
     id: "event-1",
-    title: "The Rock Mission Launch & Preview Service",
-    date: "Sunday, September 13, 2026",
-    time: "10:00 AM - 11:30 AM",
+    title: "The Rock Mission Service",
+    date: "Saturday, January 19, 2027",
+    time: "4:00 PM - 5:30 PM",
     location: "1825 N Clairemont Ave (Cornerstone Auditorium)",
     category: "Worship",
-    description: "Join us for our special Grand Preview Service! Uplifting worship, a dedicated kids program, food trucks, and great coffee. Everyone is welcome—come as you are!",
+    description: "Join us for our service! Uplifting worship, kids activities, and great coffee. Everyone is welcome—come as you are!",
     isFeatured: true
   },
-  {
-    id: "event-2",
-    title: "Community Kickoff Cookout & Lawn Games",
-    date: "Saturday, September 19, 2026",
-    time: "12:00 PM - 3:00 PM",
-    location: "Carson Park (Pine Pavilion), Eau Claire",
-    category: "Community",
-    description: "Free burgers, brats, yard games, and face painting for the kids! A casual afternoon to meet neighbors and make new friends.",
-    isFeatured: true
-  },
-  {
-    id: "event-3",
-    title: "The Rock Men's Breakfast & Word",
-    date: "Saturday, September 26, 2026",
-    time: "8:00 AM - 9:30 AM",
-    location: "Cornerstone Cafe Commons",
-    category: "Study",
-    description: "Hearty breakfast, strong coffee, and an open conversation on balancing work, faith, and family.",
-    isFeatured: false
-  }
 ];
 
 export const initialGroups: SmallGroup[] = [

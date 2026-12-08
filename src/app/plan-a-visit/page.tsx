@@ -177,7 +177,7 @@ export default function PlanVisitPage() {
                       placeholder="Jane Doe"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-compass-teal text-sm"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-compass-teal text-base sm:text-sm"
                     />
                   </div>
 
@@ -191,7 +191,7 @@ export default function PlanVisitPage() {
                       placeholder="jane@example.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-compass-teal text-sm"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-compass-teal text-base sm:text-sm"
                     />
                   </div>
                 </div>
@@ -206,7 +206,7 @@ export default function PlanVisitPage() {
                       placeholder="(715) 555-0199"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-compass-teal text-sm"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-compass-teal text-base sm:text-sm"
                     />
                   </div>
 
@@ -217,7 +217,7 @@ export default function PlanVisitPage() {
                     <select
                       value={formData.kidsCount}
                       onChange={(e) => setFormData({ ...formData, kidsCount: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-compass-teal text-sm bg-white"
+                      className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-compass-teal text-base sm:text-sm bg-white"
                     >
                       <option value="0">No kids this time</option>
                       <option value="1">1 child</option>
@@ -235,7 +235,7 @@ export default function PlanVisitPage() {
                     type="date"
                     value={formData.dateAttending}
                     onChange={(e) => setFormData({ ...formData, dateAttending: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-compass-teal text-sm bg-white"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-compass-teal text-base sm:text-sm bg-white"
                   />
                 </div>
 
@@ -248,7 +248,7 @@ export default function PlanVisitPage() {
                     placeholder="E.g. Where is the best entrance for strollers? We have a food allergy..."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-compass-teal text-sm"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-compass-teal text-base sm:text-sm"
                   />
                 </div>
 

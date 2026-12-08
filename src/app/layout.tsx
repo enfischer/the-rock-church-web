@@ -9,6 +9,7 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
+  viewportFit: 'cover',
 };
 
 export const metadata: Metadata = {
@@ -42,7 +43,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className="min-h-screen flex flex-col bg-slate-50 text-slate-900 antialiased selection:bg-compass-teal selection:text-white pb-14 md:pb-0">
+      <body className="min-h-screen flex flex-col bg-[#fbf8f2] text-slate-900 antialiased selection:bg-compass-teal selection:text-white pb-20 md:pb-0">
         <Navbar />
         <main className="flex-grow">{children}</main>
         <Footer />

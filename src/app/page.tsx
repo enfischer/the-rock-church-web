@@ -25,7 +25,7 @@ export default function HomePage() {
   return (
     <div>
       {/* 1. HERO SECTION (THE ROCK WATERCOLOR LANDSCAPE & ARCHED CROSS) */}
-      <section className="relative min-h-[90vh] flex items-center justify-center bg-rock-hero text-slate-900 overflow-hidden py-20 px-4 sm:px-6 lg:px-8 border-b border-amber-200/70">
+      <section className="relative min-h-[82vh] sm:min-h-[90vh] flex items-center justify-center bg-rock-hero text-slate-900 overflow-hidden py-12 sm:py-20 px-4 sm:px-6 lg:px-8 border-b border-amber-200/70">
 
         <div className="relative max-w-5xl mx-auto text-center z-10 flex flex-col items-center">
           

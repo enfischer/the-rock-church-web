@@ -7,7 +7,8 @@ import { Menu, X, Heart, Calendar, BookOpen, Users, MapPin } from 'lucide-react'
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const pathname = usePathname();
+  const pathname = usePathname() || '/';
+  const normalizedPath = pathname === '/' ? '/' : pathname.replace(/\/$/, '');
 
   const navLinks = [
     { href: '/plan-a-visit', label: 'Plan a Visit', highlight: true },
@@ -16,6 +17,11 @@ export default function Navbar() {
     { href: '/events', label: 'Events' },
     { href: '/about', label: 'About & Faith' },
     { href: '/give', label: 'Give' },
+  ];
+
+  const mobileExtraLinks = [
+    { href: '/devotions', label: 'Daily Devotions' },
+    { href: '/notes', label: 'Service Notes' },
   ];
 
   return (
@@ -53,11 +59,11 @@ export default function Navbar() {
       {/* Main Navigation Bar */}
       <header className="sticky top-0 z-50 glass-nav border-b border-white/10 transition-all duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-20">
+          <div className="flex justify-between items-center h-16 sm:h-20">
             
             {/* Logo Lockup */}
-            <Link href="/" className="flex items-center space-x-3 group">
-              <div className="w-11 h-11 rounded-xl bg-white border border-white/30 flex items-center justify-center shadow-md group-hover:border-compass-cyan transition-colors p-1 overflow-hidden">
+            <Link href="/" className="flex items-center space-x-2.5 sm:space-x-3 group">
+              <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-white border border-white/30 flex items-center justify-center shadow-md group-hover:border-compass-cyan transition-colors p-1 overflow-hidden flex-shrink-0">
                 <img
                   src="/branding/the_rock_logo_192.png"
                   alt="The Rock Lutheran Church Logo"
@@ -66,19 +72,19 @@ export default function Navbar() {
               </div>
               <div className="flex flex-col">
                 <div className="flex items-baseline space-x-1.5 leading-none">
-                  <span className="text-2xl font-black tracking-wider text-white">THE ROCK</span>
+                  <span className="text-xl sm:text-2xl font-black tracking-wider text-white">THE ROCK</span>
                   <span className="text-[10px] font-bold text-compass-cyan tracking-widest uppercase">WELS</span>
                 </div>
-                <span className="text-[10px] font-semibold text-slate-400 tracking-wider uppercase mt-1">
+                <span className="text-[9px] sm:text-[10px] font-semibold text-slate-300 tracking-wider uppercase mt-1">
                   Built On The Unshakable
                 </span>
               </div>
             </Link>
 
             {/* Desktop Navigation Links */}
-            <nav className="hidden lg:flex items-center space-x-1">
+            <nav aria-label="Primary Navigation" className="hidden lg:flex items-center space-x-1">
               {navLinks.map((link) => {
-                const isActive = pathname === link.href;
+                const isActive = normalizedPath === link.href;
                 if (link.highlight) {
                   return (
                     <Link
@@ -97,7 +103,7 @@ export default function Navbar() {
                     href={link.href}
                     className={`px-4 py-2 rounded-md text-sm font-medium transition-colors ${
                       isActive
-                        ? 'text-compass-cyan font-bold bg-white/5'
+                        ? 'text-compass-cyan font-bold bg-white/10'
                         : 'text-slate-200 hover:text-white hover:bg-white/5'
                     }`}
                   >
@@ -111,8 +117,9 @@ export default function Navbar() {
             <div className="lg:hidden flex items-center">
               <button
                 onClick={() => setIsOpen(!isOpen)}
-                className="p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 focus:outline-none"
+                className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-lg text-slate-200 hover:text-white hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-compass-cyan"
                 aria-label="Toggle Menu"
+                aria-expanded={isOpen}
               >
                 {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
               </button>
@@ -120,18 +127,18 @@ export default function Navbar() {
           </div>
         </div>
 
-        {/* Mobile Dropdown Drawer */}
+        {/* Mobile / Tablet Dropdown Drawer */}
         {isOpen && (
-          <div className="lg:hidden bg-compass-navy-deep border-b border-white/10 px-4 pt-3 pb-6 space-y-2">
-            {navLinks.map((link) => (
+          <div className="lg:hidden bg-compass-navy-deep border-b border-white/10 px-4 pt-3 pb-6 space-y-1.5 max-h-[80vh] overflow-y-auto shadow-2xl">
+            {[...navLinks, ...mobileExtraLinks].map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setIsOpen(false)}
-                className={`block px-4 py-3 rounded-lg text-base font-medium ${
-                  link.highlight
-                    ? 'bg-gradient-to-r from-compass-teal to-compass-cyan text-compass-navy font-bold text-center mt-2'
-                    : pathname === link.href
+                className={`block px-4 py-3.5 rounded-xl text-base font-medium transition-colors ${
+                  'highlight' in link && link.highlight
+                    ? 'bg-gradient-to-r from-compass-teal to-compass-cyan text-compass-navy font-bold text-center mb-2'
+                    : normalizedPath === link.href
                     ? 'text-compass-cyan bg-white/10 font-bold'
                     : 'text-slate-200 hover:bg-white/5'
                 }`}

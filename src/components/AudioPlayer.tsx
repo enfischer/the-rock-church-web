@@ -126,9 +126,10 @@ export default function AudioPlayer({ sermon }: AudioPlayerProps) {
           max={duration || 100}
           value={currentTime}
           onChange={handleSeek}
-          className="w-full h-1.5 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-compass-cyan"
+          aria-label="Seek audio position"
+          className="w-full h-2 bg-white/20 rounded-lg appearance-none cursor-pointer accent-compass-cyan"
         />
-        <div className="flex justify-between text-xs text-slate-400 font-mono">
+        <div className="flex justify-between text-xs text-slate-300 font-mono">
           <span>{formatTime(currentTime)}</span>
           <span>{duration ? formatTime(duration) : sermon.duration}</span>
         </div>
@@ -138,8 +139,9 @@ export default function AudioPlayer({ sermon }: AudioPlayerProps) {
       <div className="flex items-center justify-center space-x-6 mt-4">
         <button
           onClick={() => skipTime(-15)}
-          className="text-slate-400 hover:text-white transition-colors"
+          className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full text-slate-300 hover:text-white hover:bg-white/10 transition-colors"
           title="Rewind 15 seconds"
+          aria-label="Rewind 15 seconds"
         >
           <RotateCcw className="w-5 h-5" />
         </button>
@@ -154,8 +156,9 @@ export default function AudioPlayer({ sermon }: AudioPlayerProps) {
 
         <button
           onClick={() => skipTime(30)}
-          className="text-slate-400 hover:text-white transition-colors"
+          className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full text-slate-300 hover:text-white hover:bg-white/10 transition-colors"
           title="Forward 30 seconds"
+          aria-label="Forward 30 seconds"
         >
           <RotateCw className="w-5 h-5" />
         </button>

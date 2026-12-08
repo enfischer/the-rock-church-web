@@ -35,14 +35,16 @@ export default function Navbar() {
               href="https://wels.net" 
               target="_blank" 
               rel="noreferrer" 
-              className="flex items-center gap-2 text-slate-300 hover:text-white transition-colors"
+              className="flex items-center gap-2 text-slate-200 hover:text-white transition-colors"
             >
-              <img 
-                src="/branding/wels_logo.png" 
-                alt="WELS Logo" 
-                className="h-4 w-auto object-contain brightness-110" 
-              />
-              <span className="text-[11px] font-semibold text-slate-400">Wisconsin Evangelical Lutheran Synod</span>
+              <span className="bg-white px-2 py-0.5 rounded-md shadow-sm inline-flex items-center">
+                <img 
+                  src="/branding/wels_logo.png" 
+                  alt="WELS Logo" 
+                  className="h-4 w-auto object-contain" 
+                />
+              </span>
+              <span className="text-[11px] font-semibold text-slate-200">Wisconsin Evangelical Lutheran Synod</span>
             </a>
           </div>
         </div>

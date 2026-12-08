@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="100%" height="100%">
+  <defs>
+    <!-- Gradients based on Cornerstone LHS Palette -->
+    <linearGradient id="compassGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#001d34" />
+      <stop offset="100%" stop-color="#0095da" />
+    </linearGradient>
+    <linearGradient id="accentGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e3cc" />
+      <stop offset="100%" stop-color="#0095da" />
+    </linearGradient>
+  </defs>
+
+  <!-- ICON GROUP (Minimalist True North Cross) -->
+  <g transform="translate(110, 120)">
+    <!-- Outer Precision Ring -->
+    <circle cx="0" cy="0" r="76" fill="none" stroke="#001d34" stroke-width="4" stroke-opacity="0.2" />
+    
+    <!-- Cardinal Ticks (Subtle Compass Dial) -->
+    <line x1="0" y1="-84" x2="0" y2="-68" stroke="#001d34" stroke-width="3" stroke-linecap="round" />
+    <line x1="84" y1="0" x2="68" y2="0" stroke="#001d34" stroke-width="3" stroke-linecap="round" />
+    <line x1="0" y1="84" x2="0" y2="68" stroke="#001d34" stroke-width="3" stroke-linecap="round" />
+    <line x1="-84" y1="0" x2="-68" y2="0" stroke="#001d34" stroke-width="3" stroke-linecap="round" />
+
+    <!-- 45-degree Minor Dots -->
+    <circle cx="50" cy="-50" r="2.5" fill="#0095da" />
+    <circle cx="50" cy="50" r="2.5" fill="#0095da" opacity="0.6" />
+    <circle cx="-50" cy="50" r="2.5" fill="#0095da" opacity="0.6" />
+    <circle cx="-50" cy="-50" r="2.5" fill="#0095da" opacity="0.6" />
+
+    <!-- West, East, South Compass Needles -->
+    <!-- South Needle (Subtle Anchor) -->
+    <polygon points="0,0 11,10 0,62 -11,10" fill="#001d34" opacity="0.85" />
+    <!-- East Needle -->
+    <polygon points="0,0 10,-11 62,0 10,11" fill="#001d34" opacity="0.65" />
+    <!-- West Needle -->
+    <polygon points="0,0 -10,-11 -62,0 -10,11" fill="#001d34" opacity="0.65" />
+
+    <!-- TRUE NORTH CROSS BEACON (God's Word as Guide) -->
+    <!-- Elongated North Star / Cross Point -->
+    <polygon points="0,0 -13,-12 0,-78 13,-12" fill="url(#compassGradient)" />
+    
+    <!-- Crossbar of the Christian Cross at North Needle -->
+    <rect x="-24" y="-56" width="48" height="6.5" rx="3.25" fill="url(#accentGlow)" />
+    <!-- Vertical Cross Highlight -->
+    <rect x="-3.25" y="-74" width="6.5" height="38" rx="3.25" fill="#00e3cc" />
+
+    <!-- Center Pivot Jewel (Light of Christ) -->
+    <circle cx="0" cy="0" r="8" fill="#ffffff" stroke="#001d34" stroke-width="3" />
+    <circle cx="0" cy="0" r="3.5" fill="#0095da" />
+  </g>
+
+  <!-- TYPOGRAPHY GROUP -->
+  <g transform="translate(230, 0)">
+    <!-- Primary Wordmark "COMPASS" -->
+    <text x="0" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="900" letter-spacing="4" fill="#001d34">COMPASS</text>
+    
+    <!-- Denominational Subhead -->
+    <text x="350" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#0095da">WELS</text>
+    
+    <!-- Slogan / Tagline "A GUIDE FOR YOUR JOURNEY" -->
+    <text x="3" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="600" letter-spacing="4.5" fill="#444340">A GUIDE FOR YOUR JOURNEY</text>
+    
+    <!-- Subtle Accent Line -->
+    <rect x="3" y="166" width="420" height="2.5" rx="1.25" fill="url(#accentGlow)" />
+    
+    <!-- Location Badge Note -->
+    <text x="3" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="1.5" fill="#7f7e7b">EAU CLAIRE, WI  •  EST. 2026</text>
+  </g>
+</svg>

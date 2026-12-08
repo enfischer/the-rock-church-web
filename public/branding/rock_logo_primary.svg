@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="100%" height="100%">
+  <defs>
+    <!-- Brand Gradients based on Cornerstone LHS Palette & Stone Theme -->
+    <linearGradient id="rockCyanTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e3cc" />
+      <stop offset="100%" stop-color="#0095da" />
+    </linearGradient>
+    <linearGradient id="rockFacetLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c3559" />
+      <stop offset="100%" stop-color="#001d34" />
+    </linearGradient>
+    <linearGradient id="rockFacetMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#002b4d" />
+      <stop offset="100%" stop-color="#00172a" />
+    </linearGradient>
+    <linearGradient id="rockCrossGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+    <linearGradient id="glowGleam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e3cc" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#0095da" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- ICON GROUP: THE ROCK + THE CROSS (Faceted Bedrock with Rising Cross) -->
+  <g transform="translate(115, 120)">
+    <!-- 1. Outer Navigational Foundation Shield / Ring -->
+    <circle cx="0" cy="0" r="86" fill="none" stroke="#001d34" stroke-width="3" stroke-opacity="0.2" />
+    <circle cx="0" cy="0" r="76" fill="none" stroke="#0095da" stroke-width="1.5" stroke-opacity="0.3" stroke-dasharray="6 4" />
+
+    <!-- 2. Radiant Foundation Light Rays -->
+    <line x1="0" y1="-86" x2="0" y2="-72" stroke="#00e3cc" stroke-width="3" stroke-linecap="round" />
+    <line x1="61" y1="-61" x2="51" y2="-51" stroke="#0095da" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+    <line x1="86" y1="0" x2="72" y2="0" stroke="#001d34" stroke-width="2.5" stroke-linecap="round" opacity="0.4" />
+    <line x1="-86" y1="0" x2="-72" y2="0" stroke="#001d34" stroke-width="2.5" stroke-linecap="round" opacity="0.4" />
+    <line x1="-61" y1="-61" x2="-51" y2="-51" stroke="#0095da" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+
+    <!-- 3. Geometric Faceted Bedrock / Mountain Monolith -->
+    <!-- Left Lower Facet -->
+    <polygon points="-64,52 -18,14 -42,52" fill="#00172a" />
+    <!-- Left Major Boulder Facet -->
+    <polygon points="-64,52 -18,14 0,38 -12,68" fill="url(#rockFacetMid)" />
+    <!-- Center-Left Base Facet -->
+    <polygon points="-12,68 0,38 0,70" fill="#001d34" />
+    <!-- Center-Right Base Facet -->
+    <polygon points="0,70 0,38 12,68" fill="#002b4d" />
+    <!-- Right Major Boulder Facet -->
+    <polygon points="64,52 18,14 0,38 12,68" fill="url(#rockFacetLight)" />
+    <!-- Right Lower Facet -->
+    <polygon points="64,52 18,14 42,52" fill="#003966" />
+
+    <!-- Upper Stone Pinnacle Facets (Left & Right Flanks) -->
+    <polygon points="-18,14 0,-18 0,38" fill="#00223e" />
+    <polygon points="18,14 0,-18 0,38" fill="#0c3559" />
+
+    <!-- 4. Chiseled Bedrock Accent Edge Lines -->
+    <polyline points="-64,52 -18,14 0,-18 18,14 64,52" fill="none" stroke="#00e3cc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="0" y1="-18" x2="0" y2="70" stroke="#0095da" stroke-width="1.5" stroke-opacity="0.7" />
+    <line x1="-18" y1="14" x2="0" y2="38" stroke="#00e3cc" stroke-width="1" stroke-opacity="0.8" />
+    <line x1="18" y1="14" x2="0" y2="38" stroke="#00e3cc" stroke-width="1" stroke-opacity="0.8" />
+
+    <!-- 5. Bedrock Base Plate / Cornerstone Beam -->
+    <rect x="-68" y="66" width="136" height="6" rx="3" fill="#001d34" />
+    <line x1="-60" y1="69" x2="60" y2="69" stroke="#00e3cc" stroke-width="1.5" stroke-linecap="round" />
+
+    <!-- 6. THE CHRISTIAN CROSS (Rising from the Rock / Crown of the Rock) -->
+    <!-- Vertical Cross Stem -->
+    <rect x="-7" y="-72" width="14" height="66" rx="3.5" fill="url(#rockCrossGrad)" stroke="#001d34" stroke-width="1.5" />
+    <!-- Horizontal Crossarm -->
+    <rect x="-30" y="-54" width="60" height="13" rx="3.5" fill="url(#rockCrossGrad)" stroke="#001d34" stroke-width="1.5" />
+
+    <!-- Cyan Inner Gleam on the Cross -->
+    <line x1="-24" y1="-47.5" x2="24" y2="-47.5" stroke="#0095da" stroke-width="3" stroke-linecap="round" />
+    <line x1="0" y1="-66" x2="0" y2="-12" stroke="#0095da" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Apex Keystone Glow Beacon -->
+    <circle cx="0" cy="-47.5" r="4.5" fill="#00e3cc" />
+    <circle cx="0" cy="-47.5" r="2" fill="#ffffff" />
+  </g>
+
+  <!-- TYPOGRAPHY GROUP -->
+  <g transform="translate(240, 0)">
+    <!-- Brand Wordmark "THE ROCK" -->
+    <text x="0" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="900" letter-spacing="4" fill="#001d34">THE ROCK</text>
+    
+    <!-- Denominational Subhead Badge -->
+    <text x="390" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#0095da">WELS</text>
+    
+    <!-- Tagline: "BUILT ON THE UNSHAKABLE" -->
+    <text x="4" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="4.5" fill="#444340">BUILT ON THE UNSHAKABLE</text>
+    
+    <!-- Accent Line -->
+    <rect x="4" y="166" width="460" height="3" rx="1.5" fill="url(#rockCyanTeal)" />
+    
+    <!-- Location & Heritage Note -->
+    <text x="4" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="2" fill="#7f7e7b">EAU CLAIRE, WI  •  A WELS MISSION CHURCH</text>
+  </g>
+</svg>

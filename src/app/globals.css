@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 29, 52;
+  --background-start-rgb: 248, 250, 252;
+  --background-end-rgb: 255, 255, 255;
+}
+
+body {
+  color: #1e293b;
+  background: #f8fafc;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #0095DA 0%, #00E3CC 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-compass-hero {
+  background: linear-gradient(135deg, rgba(0, 29, 52, 0.95) 0%, rgba(0, 18, 34, 0.98) 100%);
+}
+
+.glow-teal {
+  box-shadow: 0 0 25px rgba(0, 227, 204, 0.25);
+}
+
+.glass-nav {
+  background: rgba(0, 29, 52, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}

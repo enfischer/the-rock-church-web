@@ -177,62 +177,33 @@ export const initialDevotionals: Devotional[] = [
 export const initialEvents: EventItem[] = [
   {
     id: "event-1",
-    title: "The Rock Mission Launch & Preview Service",
-    date: "Sunday, September 13, 2026",
-    time: "10:00 AM - 11:30 AM",
+    title: "The Rock Mission Service",
+    date: "Saturday, January 16, 2027",
+    time: "4:00 PM - 5:30 PM",
     location: "1825 N Clairemont Ave (Cornerstone Auditorium)",
     category: "Worship",
-    description: "Join us for our special Grand Preview Service! Uplifting worship, a dedicated kids program, food trucks, and great coffee. Everyone is welcome—come as you are!",
+    description: "Join us for our service! Uplifting worship, kids welcome, and great coffee. Everyone is welcome—come as you are!",
     isFeatured: true
-  },
-  {
-    id: "event-2",
-    title: "Community Kickoff Cookout & Lawn Games",
-    date: "Saturday, September 19, 2026",
-    time: "12:00 PM - 3:00 PM",
-    location: "Carson Park (Pine Pavilion), Eau Claire",
-    category: "Community",
-    description: "Free burgers, brats, yard games, and face painting for the kids! A casual afternoon to meet neighbors and make new friends.",
-    isFeatured: true
-  },
-  {
-    id: "event-3",
-    title: "The Rock Men's Breakfast & Word",
-    date: "Saturday, September 26, 2026",
-    time: "8:00 AM - 9:30 AM",
-    location: "Cornerstone Cafe Commons",
-    category: "Study",
-    description: "Hearty breakfast, strong coffee, and an open conversation on balancing work, faith, and family.",
-    isFeatured: false
   }
 ];
 
 export const initialGroups: SmallGroup[] = [
   {
     id: "grp-1",
-    name: "North Clairemont Young Adults & Pros",
-    leader: "Mark & Sarah Lindqvist",
+    name: "Worship Musician Team",
+    leader: "Maggie Schwartz, Ann Marohn, Eric Fischer",
     schedule: "Tuesdays @ 7:00 PM (Bi-weekly)",
-    location: "Clairemont Area Homes / Coffee Shops",
-    focus: "Navigating Career, Relationships, & Faith",
-    description: "A relaxed circle for 20s and 30s to dig into Scripture, share life honesties, and support one another through the week."
+    location: "1825 N Clairemont Ave Campus",
+    focus: "Discussion of worship musical additions.  Performance practices.  Fun and laughs trying!",
+    description: "This is a group available to all to join.  We strive to do our best to plan appropriate and relatable musical choices to our sermon and service content.  Our aim is to have fun while we try to beautify our service with music!"
   },
   {
     id: "grp-2",
-    name: "Chippewa Valley Families & Kids",
-    leader: "Pastor Dan & Rachel Fischer",
-    schedule: "Every 1st & 3rd Sunday @ 4:30 PM",
+    name: "Worship Committee",
+    leader: "Tom Brandt",
+    schedule: "Once per month - as announced",
     location: "1825 N Clairemont Ave Campus",
-    focus: "Parenting with Grace & Biblical Foundations",
-    description: "Bring the whole crew! We eat dinner together, let the kids play, and discuss practical ways to bring Jesus into everyday family rhythms."
-  },
-  {
-    id: "grp-3",
-    name: "Women of the Word (Midweek Morning)",
-    leader: "Hannah Becker",
-    schedule: "Thursdays @ 9:30 AM",
-    location: "Cornerstone Commons (Childcare Provided)",
-    focus: "Inductive Bible Study: Philippians",
-    description: "A welcoming morning study focusing on finding deep joy, unshakable strength, and contentment in Christ during every season of life."
+    focus: "Selecting worship service content and execution of a service in an ordrly manner",
+    description:"Discussing and ordering our service content to the best of our ability to praise and honor our God."
   }
 ];

@@ -89,10 +89,10 @@ export const churchData: ChurchInfo = {
   },
   services: [
     {
-      day: "Every Sunday",
-      time: "10:00 AM",
-      coffeeTime: "9:30 AM",
-      description: "Casual, welcoming Christ-centered worship with inspiring music, children's message, and practical Gospel teaching."
+      day: "Selected Saturdays",
+      time: "4:00 PM",
+      coffeeTime: "3:30 PM",
+      description: "Casual, welcoming Christ-centered worship with inspiring music, children welcome, and practical Gospel teaching."
     }
   ]
 };
@@ -203,7 +203,7 @@ export const initialGroups: SmallGroup[] = [
     leader: "Tom Brandt",
     schedule: "Once per month - as announced",
     location: "1825 N Clairemont Ave Campus",
-    focus: "Selecting worship service content and execution of a service in an ordrly manner",
-    description:"Discussing and ordering our service content to the best of our ability to praise and honor our God."
+    focus: "Selecting worship service content and execution of a service in an orderly manner",
+    description: "Discussing and ordering our service content to the best of our ability to praise and honor our God."
   }
 ];

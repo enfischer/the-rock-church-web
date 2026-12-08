@@ -205,7 +205,7 @@ export default function HomePage() {
                 </div>
                 <div className="flex items-center gap-3 text-sm text-slate-200">
                   <CheckCircle2 className="w-5 h-5 text-compass-cyan flex-shrink-0" />
-                  <span>Available on mobile app, Spotify, & Apple Podcasts</span>
+                  <span>Listen online right here anytime on desktop or mobile</span>
                 </div>
               </div>
               <div>
@@ -348,41 +348,6 @@ export default function HomePage() {
                 </div>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 6. MOBILE APP PROMO BANNER */}
-      <section className="py-16 bg-compass-navy-deep text-white border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-gradient-to-r from-compass-navy-card to-compass-navy rounded-3xl p-8 sm:p-12 border border-white/10 flex flex-col md:flex-row items-center justify-between gap-8">
-            <div className="space-y-4 max-w-2xl">
-              <span className="text-xs font-bold text-compass-cyan uppercase tracking-widest">
-                Stay Connected 7 Days a Week
-              </span>
-              <h2 className="text-3xl font-extrabold text-white">
-                Download The Rock Church Mobile App
-              </h2>
-              <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                Take God&apos;s Word wherever you go. Enjoy daily devotions, offline sermon audio, interactive sermon notes, and prayer requests right from your Android or iPhone device.
-              </p>
-              <div className="flex flex-wrap gap-4 pt-2">
-                <span className="inline-flex items-center gap-2 bg-white/10 border border-white/20 px-4 py-2 rounded-lg text-xs font-bold text-slate-200">
-                  📱 Android (Google Play) Ready
-                </span>
-                <span className="inline-flex items-center gap-2 bg-white/10 border border-white/20 px-4 py-2 rounded-lg text-xs font-bold text-slate-200">
-                  🍎 iOS (Apple App Store) Ready
-                </span>
-              </div>
-            </div>
-            <div>
-              <Link
-                href="/plan-a-visit"
-                className="bg-gradient-to-r from-compass-teal to-compass-cyan text-compass-navy font-black px-8 py-4 rounded-xl text-base shadow-lg hover:scale-105 transition-all inline-block whitespace-nowrap"
-              >
-                Join the Mission
-              </Link>
-            </div>
           </div>
         </div>
       </section>

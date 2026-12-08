@@ -15,6 +15,10 @@ export const metadata: Metadata = {
   title: 'The Rock Lutheran Church | Built on the Unshakable | Eau Claire, WI (WELS)',
   description: 'Welcome to The Rock, a new WELS mission church in Eau Claire, WI meeting at Cornerstone Lutheran High School. Discover Jesus Christ as your unshakable foundation.',
   manifest: '/manifest.json',
+  icons: {
+    icon: '/branding/the_rock_logo_192.png',
+    apple: '/branding/the_rock_logo.png',
+  },
   appleWebApp: {
     capable: true,
     statusBarStyle: 'black-translucent',

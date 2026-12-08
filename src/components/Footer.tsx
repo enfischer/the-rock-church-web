@@ -27,32 +27,12 @@ export default function Footer() {
           {/* Col 1: Identity & Mission */}
           <div className="space-y-4">
             <div className="flex items-center space-x-3">
-              <div className="w-10 h-10 rounded-xl bg-compass-navy-card border border-compass-cyan/40 flex items-center justify-center p-1">
-                <svg className="w-full h-full text-compass-cyan" viewBox="0 0 512 512" fill="none">
-                  <circle cx="256" cy="256" r="184" stroke="#ffffff" strokeWidth="14" strokeOpacity="0.2" />
-                  <circle cx="256" cy="256" r="160" stroke="#00e3cc" strokeWidth="8" strokeOpacity="0.4" strokeDasharray="10 8" />
-                  
-                  {/* Bedrock Facets */}
-                  <polygon points="120,380 216,290 256,340 230,410" fill="#00172a" />
-                  <polygon points="230,410 256,340 256,416" fill="#001d34" />
-                  <polygon points="256,416 256,340 282,410" fill="#0c3559" />
-                  <polygon points="392,380 296,290 256,340 282,410" fill="#134773" />
-                  <polygon points="216,290 256,220 256,340" fill="#0a2a47" />
-                  <polygon points="296,290 256,220 256,340" fill="#1a598e" />
-
-                  {/* Chiseled Ridges */}
-                  <polyline points="120,380 216,290 256,220 296,290 392,380" fill="none" stroke="#00e3cc" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
-                  <line x1="256" y1="220" x2="256" y2="416" stroke="#0095da" strokeWidth="4" />
-                  <rect x="110" y="408" width="292" height="14" rx="7" fill="#001222" stroke="#00e3cc" strokeWidth="3" />
-
-                  {/* Christian Cross */}
-                  <rect x="238" y="96" width="36" height="148" rx="8" fill="#ffffff" />
-                  <rect x="180" y="140" width="152" height="36" rx="8" fill="#ffffff" />
-                  <line x1="194" y1="158" x2="318" y2="158" stroke="#0095da" strokeWidth="8" strokeLinecap="round" />
-                  <line x1="256" y1="110" x2="256" y2="230" stroke="#0095da" strokeWidth="8" strokeLinecap="round" />
-                  <circle cx="256" cy="158" r="14" fill="#001d34" stroke="#ffffff" strokeWidth="3" />
-                  <circle cx="256" cy="158" r="6" fill="#00e3cc" />
-                </svg>
+              <div className="w-11 h-11 rounded-xl bg-white border border-white/20 flex items-center justify-center shadow-md p-1 overflow-hidden">
+                <img
+                  src="/branding/the_rock_logo_192.png"
+                  alt="The Rock Lutheran Church Logo"
+                  className="w-full h-full object-contain"
+                />
               </div>
               <div>
                 <span className="text-xl font-black tracking-wider text-white">THE ROCK</span>

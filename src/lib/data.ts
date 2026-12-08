@@ -89,9 +89,9 @@ export const churchData: ChurchInfo = {
   },
   services: [
     {
-      day: "Selected Saturdays",
-      time: "4:00 PM",
-      coffeeTime: "3:30 PM",
+      day: "Saturdays",
+      time: "4:00PM",
+      coffeeTime: "Before and After Services",
       description: "Casual, welcoming Christ-centered worship with inspiring music, children welcome, and practical Gospel teaching."
     }
   ]

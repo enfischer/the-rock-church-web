@@ -140,7 +140,7 @@ export default function AboutPage() {
               href="/plan-a-visit"
               className="bg-gradient-to-r from-compass-teal to-compass-cyan text-compass-navy font-bold px-7 py-3.5 rounded-xl text-sm shadow-lg inline-block whitespace-nowrap"
             >
-              Plan Your Visit This Sunday
+              Plan Your Visit This Saturday
             </Link>
           </div>
         </div>

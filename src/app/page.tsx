@@ -103,8 +103,8 @@ export default function HomePage() {
                 <Clock className="w-5 h-5" />
               </div>
               <div>
-                <h4 className="text-sm sm:text-base font-bold text-compass-navy">Saturdays @ 4:00 PM</h4>
-                <p className="text-xs text-slate-600 mt-0.5">Coffee &amp; snacks @ After Services</p>
+                <h4 className="text-sm sm:text-base font-bold text-compass-navy">Saturdays @ 4:00PM</h4>
+                <p className="text-xs text-slate-600 mt-0.5">Coffee: Before and After Services</p>
               </div>
             </div>
 
@@ -284,7 +284,8 @@ export default function HomePage() {
               <div className="border-t border-white/10 pt-4 flex justify-between items-center text-xs">
                 <div>
                   <span className="text-slate-400 block">Service Time</span>
-                  <span className="text-compass-cyan font-bold text-sm">Saturdays @ 4:00 PM</span>
+                  <span className="text-compass-cyan font-bold text-sm">Saturdays @ 4:00PM</span>
+                  <span className="text-slate-300 block mt-0.5">Coffee: Before and After Services</span>
                 </div>
                 <a
                   href={`https://maps.google.com/?q=${encodeURIComponent('1825 N Clairemont Ave, Eau Claire, WI 54703')}`}

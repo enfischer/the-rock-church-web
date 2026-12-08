@@ -35,7 +35,7 @@ export default function PlanVisitPage() {
         `Name: ${formData.name}`,
         `Email: ${formData.email}`,
         formData.phone ? `Phone: ${formData.phone}` : null,
-        `Sunday Visiting: ${formData.dateAttending}`,
+        `Saturday Visiting: ${formData.dateAttending}`,
         `Kids: ${formData.kidsCount}`,
         formData.message ? `Notes: ${formData.message}` : null,
       ]
@@ -145,7 +145,7 @@ export default function PlanVisitPage() {
                 <p className="text-sm text-emerald-700 max-w-md mx-auto">
                   {status === 'mailto'
                     ? `Your email app should open with your RSVP pre-filled for ${churchData.contact.email}. Just hit Send — we look forward to welcoming you at ${churchData.address.street}!`
-                    : `Your visit details have been received. We look forward to welcoming you at ${churchData.address.street} this Sunday!`}
+                    : `Your visit details have been received. We look forward to welcoming you at ${churchData.address.street} this Saturday!`}
                 </p>
                 {status === 'mailto' && (
                   <div className="pt-1">
@@ -229,7 +229,7 @@ export default function PlanVisitPage() {
 
                 <div>
                   <label className="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
-                    Which Sunday are you planning to visit?
+                    Which Saturday are you planning to visit?
                   </label>
                   <input
                     type="date"
@@ -283,8 +283,8 @@ export default function PlanVisitPage() {
                 <div className="flex items-start gap-3">
                   <Clock className="w-5 h-5 text-compass-cyan mt-0.5 flex-shrink-0" />
                   <div>
-                    <strong className="text-white block">Every Sunday @ 10:00 AM</strong>
-                    <span className="text-slate-400">Coffee Bar Opens @ 9:30 AM</span>
+                    <strong className="text-white block">Saturdays @ 4:00PM</strong>
+                    <span className="text-slate-400">Coffee: Before and After Services</span>
                   </div>
                 </div>
 

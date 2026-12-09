@@ -104,7 +104,7 @@ export default function HomePage() {
               </div>
               <div>
                 <h4 className="text-sm sm:text-base font-bold text-compass-navy">Saturdays @ 4:00PM</h4>
-                <p className="text-xs text-slate-600 mt-0.5">Coffee: Before and After Services</p>
+                <p className="text-xs text-slate-600 mt-0.5">Coffee Socials: Before and After Services</p>
               </div>
             </div>
 
@@ -176,7 +176,7 @@ export default function HomePage() {
               </div>
               <h3 className="text-xl font-bold text-compass-navy mb-3">Community Over Isolation</h3>
               <p className="text-slate-600 text-sm leading-relaxed">
-                Sunday is only the beginning. Through The Rock Small Groups, families, young adults, and seekers build authentic friendships and support each other through the week.
+                Saturday worship is only the beginning. Through The Rock Small Groups, families, young adults, and seekers build authentic friendships and support each other through the week.
               </p>
             </div>
           </div>
@@ -196,7 +196,7 @@ export default function HomePage() {
                 Experience the Message from Anywhere
               </h2>
               <p className="text-slate-300 leading-relaxed">
-                Missed a Sunday or want to explore our teaching before visiting in person? Listen to our latest message or browse our complete library of Gospel teaching.
+                Missed a Saturday service or want to explore our teaching before visiting in person? Listen to our latest message or browse our complete library of Gospel teaching.
               </p>
               <div className="space-y-3 pt-2">
                 <div className="flex items-center gap-3 text-sm text-slate-200">
@@ -285,7 +285,7 @@ export default function HomePage() {
                 <div>
                   <span className="text-slate-400 block">Service Time</span>
                   <span className="text-compass-cyan font-bold text-sm">Saturdays @ 4:00PM</span>
-                  <span className="text-slate-300 block mt-0.5">Coffee: Before and After Services</span>
+                  <span className="text-slate-300 block mt-0.5">Coffee Socials: Before and After Services</span>
                 </div>
                 <a
                   href={`https://maps.google.com/?q=${encodeURIComponent('1825 N Clairemont Ave, Eau Claire, WI 54703')}`}

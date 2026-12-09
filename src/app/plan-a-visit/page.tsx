@@ -21,7 +21,7 @@ export default function PlanVisitPage() {
     name: '',
     email: '',
     phone: '',
-    dateAttending: '2026-09-13',
+    dateAttending: '2027-01-16',
     kidsCount: '0',
     message: '',
   });
@@ -120,7 +120,7 @@ export default function PlanVisitPage() {
             Plan Your First Visit to The Rock
           </h1>
           <p className="text-slate-600 mt-4 text-lg leading-relaxed">
-            We know visiting a new church can be intimidating. Let us know you&apos;re coming so we can meet you at the door, show you around, and make your morning effortless.
+            We know visiting a new church can be intimidating. Let us know you&apos;re coming so we can meet you at the door, show you around, and make your Saturday visit effortless.
           </p>
         </div>
 
@@ -284,7 +284,7 @@ export default function PlanVisitPage() {
                   <Clock className="w-5 h-5 text-compass-cyan mt-0.5 flex-shrink-0" />
                   <div>
                     <strong className="text-white block">Saturdays @ 4:00PM</strong>
-                    <span className="text-slate-400">Coffee: Before and After Services</span>
+                    <span className="text-slate-400">Coffee Socials: Before and After Services</span>
                   </div>
                 </div>
 
@@ -333,7 +333,7 @@ export default function PlanVisitPage() {
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-10">
             <h2 className="text-3xl font-extrabold text-compass-navy">What to Expect: Common Questions</h2>
-            <p className="text-slate-600 mt-2 text-sm">Everything you might be wondering about your first morning with us.</p>
+            <p className="text-slate-600 mt-2 text-sm">Everything you might be wondering about your first Saturday with us.</p>
           </div>
 
           <div className="space-y-4">

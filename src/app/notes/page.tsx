@@ -53,7 +53,7 @@ export default function SermonNotesPage() {
         {/* Header */}
         <div className="text-center mb-8">
           <div className="inline-flex items-center gap-1.5 bg-compass-teal text-white text-xs font-bold uppercase tracking-widest px-3.5 py-1 rounded-full mb-3 shadow-sm">
-            <Sparkles className="w-3.5 h-3.5" /> Sunday Live Worship Notes
+            <Sparkles className="w-3.5 h-3.5" /> Saturday Live Worship Notes
           </div>
           <h1 className="text-3xl sm:text-4xl font-black text-compass-navy">
             {currentSermon.title}

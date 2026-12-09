@@ -34,7 +34,7 @@ export default function Navbar() {
               <MapPin className="w-3.5 h-3.5" /> 1825 N Clairemont Ave, Eau Claire, WI
             </span>
             <span className="text-slate-500">•</span>
-            <span>Saturdays @ 4:00PM (Coffee: Before and After Services)</span>
+            <span>Saturdays @ 4:00PM (Coffee Socials: Before and After Services)</span>
           </div>
           <div className="flex items-center space-x-3">
             <a 

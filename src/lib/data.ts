@@ -100,19 +100,20 @@ export const churchData: ChurchInfo = {
 export const initialSermons: Sermon[] = [
   {
     id: "sermon-1",
-    title: "Built to Last: Standing on the Unshakable",
-    series: "The Solid Rock",
-    speaker: "Pastor Dan Fischer",
-    date: "August 16, 2026",
-    scripture: "Matthew 7:24-29",
-    duration: "28:45",
-    audioUrl: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
-    thumbnail: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
-    description: "In a culture of shifting trends and emotional storms, Jesus is our bedrock foundation. Discover the peace and certainty that come when your life is anchored to Christ.",
+    title: "The Second Sunday in Advent",
+    series: "Advent",
+    speaker: "St. Mark Lutheran Church (WELS)",
+    date: "December 6, 2026",
+    scripture: "Advent Worship Service",
+    duration: "Video",
+    audioUrl: "",
+    videoUrl: "https://www.youtube.com/embed/lpBPGIKCupo?rel=0",
+    thumbnail: "https://i.ytimg.com/vi/lpBPGIKCupo/hqdefault.jpg",
+    description: "Watch the latest sermon video from St. Mark Lutheran Church (WELS) in Eau Claire, WI.",
     notesOutline: [
-      "1. Shifting Sand vs. Bedrock: What are we actually building our daily security upon?",
-      "2. The Certainty of Storms: Jesus didn't say IF the rain falls, but WHEN it comes.",
-      "3. The Rock is Christ: Forgiveness and grace that no storm in life can ever wash away."
+      "1. Preparing our hearts in the season of Advent for the coming of Christ.",
+      "2. Standing on the sure promises of God's Word amid life's uncertainties.",
+      "3. Watch more archived sermons anytime at stmark-wels.org/church/worship.phtml."
     ]
   },
   {

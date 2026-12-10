@@ -78,6 +78,61 @@ export default function AudioPlayer({ sermon }: AudioPlayerProps) {
     return `${minutes}:${remainingSeconds < 10 ? '0' : ''}${remainingSeconds}`;
   };
 
+  if (sermon.videoUrl) {
+    const videoId = sermon.videoUrl.includes('/embed/')
+      ? sermon.videoUrl.split('/embed/')[1].split('?')[0]
+      : '';
+    const youtubeWatchUrl = videoId
+      ? `https://www.youtube.com/watch?v=${videoId}`
+      : sermon.videoUrl;
+
+    return (
+      <div className="bg-compass-navy-card border border-white/10 rounded-2xl p-5 sm:p-6 text-white shadow-xl glow-teal">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+          <div>
+            <span className="text-xs font-bold text-compass-cyan uppercase tracking-wider bg-compass-cyan/10 px-2.5 py-1 rounded-full border border-compass-cyan/20">
+              Series: {sermon.series}
+            </span>
+            <h3 className="text-xl font-bold text-white mt-1.5">{sermon.title}</h3>
+            <p className="text-sm text-slate-300">
+              {sermon.speaker} • {sermon.date}
+            </p>
+          </div>
+          <a
+            href={youtubeWatchUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="text-xs font-bold bg-white/10 hover:bg-white/20 text-slate-100 px-3.5 py-2 rounded-lg border border-white/15 transition-colors self-start sm:self-center whitespace-nowrap"
+          >
+            Watch on YouTube
+          </a>
+        </div>
+
+        <div className="relative w-full aspect-video rounded-xl overflow-hidden bg-black/50 border border-white/10">
+          <iframe
+            src={sermon.videoUrl}
+            title={sermon.title}
+            className="absolute inset-0 w-full h-full"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+          />
+        </div>
+
+        <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300">
+          <span>Sermon video via St. Mark Lutheran Church (WELS)</span>
+          <a
+            href="https://www.stmark-wels.org/church/worship.phtml"
+            target="_blank"
+            rel="noreferrer"
+            className="text-compass-cyan hover:underline font-semibold"
+          >
+            More sermons at stmark-wels.org →
+          </a>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="bg-compass-navy-card border border-white/10 rounded-2xl p-6 text-white shadow-xl glow-teal">
       <audio

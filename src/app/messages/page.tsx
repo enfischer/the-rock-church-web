@@ -10,7 +10,7 @@ export default function MessagesPage() {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedSeries, setSelectedSeries] = useState('All');
 
-  const seriesList = ['All', 'True North', 'Planting Roots'];
+  const seriesList = ['All', ...Array.from(new Set(initialSermons.map(s => s.series)))];
 
   const filteredSermons = initialSermons.filter(sermon => {
     const matchesSearch = sermon.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
